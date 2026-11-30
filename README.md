@@ -1,4 +1,4 @@
-# Childhood BMI genetics analysis code
+# Overview
 
 This repository contains the R analysis code accompanying the paper "The contribution of genetics to childhood BMI has increased over the last century" by Olafsdottir et al. It includes analysis scripts, reusable helper functions, and public reference tables. Participant-level data and the upstream data-preparation pipeline are not included.
 
